@@ -53,6 +53,7 @@ This project demonstrates several Python OOP concepts:
 Person
 ├── Student
 └── Teacher
+
 Course
 
 `Student` and `Teacher` classes inherit from the class `Person` as it has common attributes such as name and ID.
