@@ -50,11 +50,13 @@ This project demonstrates several Python OOP concepts:
 
 ## Class Structure
 
+```text
 Person
 ├── Student
 └── Teacher
 
 Course
+```
 
 `Student` and `Teacher` classes inherit from the class `Person` as it has common attributes such as name and ID.
 `Course` class manages course information and student enrollment.
